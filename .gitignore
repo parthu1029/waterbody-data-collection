@@ -1,0 +1,30 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment files (all .env anywhere)
+.env
+.env.*
+
+# Node (frontend)
+node_modules/
+
+# Python (backend)
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+
+# Virtual envs
+venv/
+.venv/
+env/
+
+# Build outputs
+dist/
+build/
